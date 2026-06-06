@@ -1,0 +1,14 @@
+# Copy this file to ".env" for local development and fill in real values.
+# In production, set these in the Vercel dashboard (Project -> Settings ->
+# Environment Variables). NEVER commit the real ".env" file.
+
+# ---- Frontend (exposed to the browser; public by design) --------------------
+# The VITE_ prefix is required so Vite includes them in the build.
+VITE_SUPABASE_URL=https://YOUR-PROJECT-ref.supabase.co
+VITE_SUPABASE_ANON_KEY=your-anon-public-key
+
+# ---- Backend (server-only; must stay secret) --------------------------------
+# Same project URL, but the SERVICE ROLE key — this one bypasses Row Level
+# Security and must never appear in frontend code or the browser.
+SUPABASE_URL=https://YOUR-PROJECT-ref.supabase.co
+SUPABASE_SERVICE_ROLE_KEY=your-service-role-secret-key
